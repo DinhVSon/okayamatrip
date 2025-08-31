@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>岡山の甘い桃 - 桃太郎の旅</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="hero">
+      <div class="hero-bg-elements">
+        <div class="floating-element">🍑</div>
+        <div class="floating-element">🌸</div>
+        <div class="floating-element">🏔️</div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <!-- Hình ảnh chính -->
+          <div class="hero-image">
+            <img src="./image/はっぴーち-thumb-600xauto-107603.jpg" alt="" />
+          </div>
+
+          <!-- タイトル -->
+          <h1>岡山の甘い桃を発見しよう</h1>
+          <p>🍑 桃太郎の旅の始まり 🍑</p>
+
+          <!-- CTA -->
+          <div class="cta-buttons">
+            <button
+              class="btn btn-primary"
+              onclick="scrollToSection('products')"
+            >
+              今すぐ発見 ✨
+            </button>
+            <button
+              class="btn btn-secondary"
+              onclick="scrollToSection('products')"
+            >
+              新鮮な桃を注文 🍑
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- セクション1：岡山の桃の紹介 -->
+    <section class="intro-section fade-in" id="intro">
+      <div class="container">
+        <div class="intro-grid">
+          <div class="intro-content">
+            <h2>🏆 日本一の桃の産地 - 岡山</h2>
+            <div class="feature-item">
+              <span class="feature-icon">🍑</span>
+              <span
+                ><strong>特徴的な味：</strong
+                >驚くほど甘く、ジューシーな果汁</span
+              >
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">☀️</span>
+              <span
+                ><strong>収穫時期：</strong
+                >夏の太陽をたっぷり浴びた7月〜8月</span
+              >
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🌟</span>
+              <span><strong>品質：</strong>厳選された最高級品のみをお届け</span>
+            </div>
+          </div>
+
+          <!-- Hình ảnh thu hoạch đào -->
+          <div style="text-align: center" class="momo">
+            <img src="./image/1200.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション2：桃太郎の物語 -->
+    <section class="story-section fade-in" id="story">
+      <div class="container">
+        <div class="story-header">
+          <h2>📖 桃太郎の物語</h2>
+          <p>「昔々、桃太郎は大きな桃の中から見つかりました...」</p>
+        </div>
+
+        <div class="story-grid">
+          <!-- Hình minh họa Momotaro -->
+          <div style="text-align: center" class="momotaro-illustration">
+            <img src="./image/momotaro.jpg" alt="" />
+          </div>
+
+          <div class="story-cards">
+            <div class="story-card">
+              <h3>🍑 桃とのつながり</h3>
+              <p>
+                桃は単なる果物ではありません。日本の有名な民話「桃太郎」の象徴でもあります。
+                岡山の桃は、この美しい物語と同じように、愛と希望に満ちた特別な存在なのです。
+              </p>
+            </div>
+
+            <div class="story-card">
+              <h3>✨ 特別な体験</h3>
+              <p>
+                岡山の桃を味わうことは、桃太郎の冒険の始まりのような特別な体験。
+                一口食べれば、その甘さと香りに心が躍ることでしょう。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション3：商品・体験 -->
+    <section class="products-section fade-in" id="products">
+      <div class="container">
+        <div class="products-header">
+          <h2>🛒 岡山の桃を体験しよう</h2>
+        </div>
+
+        <div class="products-grid">
+          <!-- 商品1 -->
+          <div class="product-card">
+            <div class="product-icon">🍑</div>
+            <h3>プレミアム桃セット</h3>
+            <p>厳選された最高級の桃6個入り</p>
+            <div class="product-price">¥3,980</div>
+            <button class="product-btn" onclick="orderProduct('premium')">
+              今すぐ注文 🛒
+            </button>
+          </div>
+
+          <!-- 体験2 -->
+          <div class="product-card">
+            <div class="product-icon">🌳</div>
+            <h3>桃狩り体験</h3>
+            <p>果樹園で桃狩りを楽しもう</p>
+            <div class="product-price">¥2,500</div>
+            <button class="product-btn" onclick="bookExperience('picking')">
+              体験を予約 🎯
+            </button>
+          </div>
+
+          <!-- 体験3 -->
+          <div class="product-card">
+            <div class="product-icon">🏛️</div>
+            <h3>桃太郎ツアー</h3>
+            <p>岡山の桃太郎ゆかりの地を巡る</p>
+            <div class="product-price">¥4,800</div>
+            <button class="product-btn" onclick="bookTour('momotaro')">
+              ツアー予約 🗺️
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション4：まとめ＆CTA -->
+    <section class="final-cta fade-in">
+      <div class="container">
+        <h2>🍑 今日、岡山の桃を体験しよう！</h2>
+        <p>
+          桃太郎の物語のように、あなたの特別な冒険が始まります。
+          岡山の甘くジューシーな桃で、忘れられない体験をお楽しみください。
+        </p>
+
+        <div class="final-buttons">
+          <button class="btn btn-primary" onclick="bookAdventure()">
+            桃太郎の旅を予約 ✨
+          </button>
+          <button class="btn btn-secondary" onclick="contact()">
+            お問い合わせ 📞
+          </button>
+        </div>
+
+        <!-- Liên kết mạng xã hội -->
+        <div class="social-links">
+          <a href="#" class="social-btn">📘</a>
+          <a href="#" class="social-btn">📷</a>
+          <a href="#" class="social-btn">🐦</a>
+        </div>
+
+        <!-- ニュースレター登録 -->
+        <div class="newsletter">
+          <div class="newsletter-form">
+            <input
+              type="email"
+              placeholder="メールアドレスを入力"
+              id="emailInput"
+            />
+            <button onclick="subscribeNewsletter()">登録 📧</button>
+          </div>
+          <p class="newsletter-note">最新情報をお届けします</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+      <div class="container">
+        <p>🍑 岡山の桃 - 桃太郎の旅 🍑</p>
+        <p>© JIBC - IB240008</p>
+      </div>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
